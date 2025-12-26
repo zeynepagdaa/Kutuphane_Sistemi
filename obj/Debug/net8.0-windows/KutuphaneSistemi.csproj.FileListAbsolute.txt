@@ -1,0 +1,17 @@
+C:\Odevler\vpa_odev_2\obj\Debug\net8.0-windows\KutuphaneSistemi.Form1.resources
+C:\Odevler\vpa_odev_2\obj\Debug\net8.0-windows\KutuphaneSistemi.csproj.GenerateResource.cache
+C:\Odevler\vpa_odev_2\obj\Debug\net8.0-windows\KutuphaneSistemi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Odevler\vpa_odev_2\obj\Debug\net8.0-windows\KutuphaneSistemi.AssemblyInfoInputs.cache
+C:\Odevler\vpa_odev_2\obj\Debug\net8.0-windows\KutuphaneSistemi.AssemblyInfo.cs
+C:\Odevler\vpa_odev_2\obj\Debug\net8.0-windows\KutuphaneSistemi.csproj.CoreCompileInputs.cache
+C:\Odevler\vpa_odev_2\obj\Debug\net8.0-windows\KutuphaneSistemi.sourcelink.json
+C:\Odevler\vpa_odev_2\bin\Debug\net8.0-windows\KutuphaneSistemi.exe
+C:\Odevler\vpa_odev_2\bin\Debug\net8.0-windows\KutuphaneSistemi.deps.json
+C:\Odevler\vpa_odev_2\bin\Debug\net8.0-windows\KutuphaneSistemi.runtimeconfig.json
+C:\Odevler\vpa_odev_2\bin\Debug\net8.0-windows\KutuphaneSistemi.dll
+C:\Odevler\vpa_odev_2\bin\Debug\net8.0-windows\KutuphaneSistemi.pdb
+C:\Odevler\vpa_odev_2\obj\Debug\net8.0-windows\KutuphaneSistemi.dll
+C:\Odevler\vpa_odev_2\obj\Debug\net8.0-windows\refint\KutuphaneSistemi.dll
+C:\Odevler\vpa_odev_2\obj\Debug\net8.0-windows\KutuphaneSistemi.pdb
+C:\Odevler\vpa_odev_2\obj\Debug\net8.0-windows\KutuphaneSistemi.genruntimeconfig.cache
+C:\Odevler\vpa_odev_2\obj\Debug\net8.0-windows\ref\KutuphaneSistemi.dll

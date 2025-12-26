@@ -1,20 +1,17 @@
-﻿namespace KutuphaneSistemi
+﻿#nullable disable
+using System;
+using System.Collections.Generic;
+namespace KutuphaneSistemi
 {
 
-    public class StackNode
-    {
-        public string Data { get; set; }
-        public StackNode Next { get; set; }
-        public StackNode(string data) { Data = data; Next = null; }
-    }
+
 
     public class LogStack
     {
-        private StackNode top;
+        private StackNode top = null!;
         public int Count { get; private set; } = 0;
 
-
-        public void Push(string LogMessage) // Yığına ekleme 
+        public void Push(string LogMessage)
         {
             StackNode newNode = new StackNode(LogMessage);
             newNode.Next = top;
@@ -22,7 +19,7 @@
             Count++;
         }
 
-        
+
         public string Pop() // Yığından çıkarma 
         {
             if (IsEmpty()) return null;

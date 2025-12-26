@@ -4,10 +4,10 @@ namespace KutuphaneSistemi
 {
     public class QueueNode
     {
-        public Student Data { get; set; }
+        public Ogrenci Data { get; set; }
         public QueueNode Next { get; set; }
 
-        public QueueNode(Student data)
+        public QueueNode(Ogrenci data)
         {
             Data = data;
             Next = null;

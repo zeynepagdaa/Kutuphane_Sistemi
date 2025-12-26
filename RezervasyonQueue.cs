@@ -1,12 +1,8 @@
-﻿namespace KutuphaneSistemi
+﻿#nullable disable
+namespace KutuphaneSistemi
 {
     
-    public class QueueNode
-    {
-        public Ogrenci Data { get; set; }
-        public QueueNode Next { get; set; }
-        public QueueNode(Ogrenci data) { Data = data; Next = null; }
-    }
+    
 
     public class RezervasyonQueue
     {
@@ -15,9 +11,9 @@
         public int Count { get; private set; } = 0;
 
 
-        public void Enqueue(Ogrenci student) // Kuyruğa ekle
+        public void Enqueue(Ogrenci Ogrenci) // Kuyruğa ekle
         {
-            QueueNode newNode = new QueueNode(student);
+            QueueNode newNode = new QueueNode(Ogrenci);
             if (IsEmpty()) { front = newNode; rear = newNode; }
             else { rear.Next = newNode; rear = newNode; }
             Count++;
