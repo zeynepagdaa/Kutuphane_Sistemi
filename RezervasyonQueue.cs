@@ -3,7 +3,6 @@ namespace KutuphaneSistemi
 {
     
     
-
     public class RezervasyonQueue
     {
         private QueueNode front;
