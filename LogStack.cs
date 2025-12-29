@@ -28,16 +28,30 @@ namespace KutuphaneSistemi
             Count--;
             return data;
         }
+        
+        public string[] GetAllLogs()
+        {
+            // Eğer hiç log yoksa boş dizi dön
+            if (Count == 0) return new string[0];
 
+            // Log sayısı kadar büyüklükte bir dizi oluştur
+            string[] logs = new string[Count];
+
+            StackNode current = top;
+            int index = 0;
+
+            // Bağlı listeyi gezip diziye aktar
+            while (current != null)
+            {
+                logs[index] = current.Data;
+                current = current.Next;
+                index++;
+            }
+            return logs;
+        }
         public bool IsEmpty() => Count == 0;
 
         
-        public System.Collections.Generic.List<string> GetAllLogs()
-        {
-            var logs = new System.Collections.Generic.List<string>();
-            StackNode current = top;
-            while (current != null) { logs.Add(current.Data); current = current.Next; }
-            return logs;
-        }
+        
     }
 }

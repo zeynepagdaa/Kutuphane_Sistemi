@@ -15,3 +15,5 @@ C:\Odevler\vpa_odev_2\obj\Debug\net8.0-windows\refint\KutuphaneSistemi.dll
 C:\Odevler\vpa_odev_2\obj\Debug\net8.0-windows\KutuphaneSistemi.pdb
 C:\Odevler\vpa_odev_2\obj\Debug\net8.0-windows\KutuphaneSistemi.genruntimeconfig.cache
 C:\Odevler\vpa_odev_2\obj\Debug\net8.0-windows\ref\KutuphaneSistemi.dll
+C:\Odevler\vpa_odev_2\obj\Debug\net8.0-windows\KutuphaneSistemi.GirisForm.resources
+C:\Odevler\vpa_odev_2\obj\Debug\net8.0-windows\KutuphaneSistemi.Properties.Resources.resources

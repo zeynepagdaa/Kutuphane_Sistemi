@@ -1,0 +1,277 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Odevler\\vpa_odev_2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B3189092-1EFB-001E-02BA-843F960DC419}|KutuphaneSistemi.csproj|c:\\odevler\\vpa_odev_2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3189092-1EFB-001E-02BA-843F960DC419}|KutuphaneSistemi.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3189092-1EFB-001E-02BA-843F960DC419}|KutuphaneSistemi.csproj|c:\\odevler\\vpa_odev_2\\girisform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3189092-1EFB-001E-02BA-843F960DC419}|KutuphaneSistemi.csproj|solutionrelative:girisform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3189092-1EFB-001E-02BA-843F960DC419}|KutuphaneSistemi.csproj|C:\\Odevler\\vpa_odev_2\\girisform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B3189092-1EFB-001E-02BA-843F960DC419}|KutuphaneSistemi.csproj|solutionrelative:girisform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3189092-1EFB-001E-02BA-843F960DC419}|KutuphaneSistemi.csproj|C:\\Odevler\\vpa_odev_2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B3189092-1EFB-001E-02BA-843F960DC419}|KutuphaneSistemi.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3189092-1EFB-001E-02BA-843F960DC419}|KutuphaneSistemi.csproj|c:\\odevler\\vpa_odev_2\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3189092-1EFB-001E-02BA-843F960DC419}|KutuphaneSistemi.csproj|solutionrelative:form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3189092-1EFB-001E-02BA-843F960DC419}|KutuphaneSistemi.csproj|c:\\odevler\\vpa_odev_2\\kutuphaneyonetim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3189092-1EFB-001E-02BA-843F960DC419}|KutuphaneSistemi.csproj|solutionrelative:kutuphaneyonetim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3189092-1EFB-001E-02BA-843F960DC419}|KutuphaneSistemi.csproj|c:\\odevler\\vpa_odev_2\\verideposu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3189092-1EFB-001E-02BA-843F960DC419}|KutuphaneSistemi.csproj|solutionrelative:verideposu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3189092-1EFB-001E-02BA-843F960DC419}|KutuphaneSistemi.csproj|c:\\odevler\\vpa_odev_2\\logstack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3189092-1EFB-001E-02BA-843F960DC419}|KutuphaneSistemi.csproj|solutionrelative:logstack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3189092-1EFB-001E-02BA-843F960DC419}|KutuphaneSistemi.csproj|c:\\odevler\\vpa_odev_2\\stacknode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3189092-1EFB-001E-02BA-843F960DC419}|KutuphaneSistemi.csproj|solutionrelative:stacknode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3189092-1EFB-001E-02BA-843F960DC419}|KutuphaneSistemi.csproj|c:\\odevler\\vpa_odev_2\\rezervasyonqueue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3189092-1EFB-001E-02BA-843F960DC419}|KutuphaneSistemi.csproj|solutionrelative:rezervasyonqueue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3189092-1EFB-001E-02BA-843F960DC419}|KutuphaneSistemi.csproj|c:\\odevler\\vpa_odev_2\\queuenode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3189092-1EFB-001E-02BA-843F960DC419}|KutuphaneSistemi.csproj|solutionrelative:queuenode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3189092-1EFB-001E-02BA-843F960DC419}|KutuphaneSistemi.csproj|c:\\odevler\\vpa_odev_2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3189092-1EFB-001E-02BA-843F960DC419}|KutuphaneSistemi.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3189092-1EFB-001E-02BA-843F960DC419}|KutuphaneSistemi.csproj|c:\\odevler\\vpa_odev_2\\ogrenci.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3189092-1EFB-001E-02BA-843F960DC419}|KutuphaneSistemi.csproj|solutionrelative:ogrenci.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3189092-1EFB-001E-02BA-843F960DC419}|KutuphaneSistemi.csproj|c:\\odevler\\vpa_odev_2\\kitap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3189092-1EFB-001E-02BA-843F960DC419}|KutuphaneSistemi.csproj|solutionrelative:kitap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3189092-1EFB-001E-02BA-843F960DC419}|KutuphaneSistemi.csproj|c:\\odevler\\vpa_odev_2\\islem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3189092-1EFB-001E-02BA-843F960DC419}|KutuphaneSistemi.csproj|solutionrelative:islem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GirisForm.cs",
+              "DocumentMoniker": "C:\\Odevler\\vpa_odev_2\\GirisForm.cs",
+              "RelativeDocumentMoniker": "GirisForm.cs",
+              "ToolTip": "C:\\Odevler\\vpa_odev_2\\GirisForm.cs",
+              "RelativeToolTip": "GirisForm.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAzwDsAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T21:17:17.307Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Odevler\\vpa_odev_2\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "Form1.Designer.cs",
+              "ToolTip": "C:\\Odevler\\vpa_odev_2\\Form1.Designer.cs",
+              "RelativeToolTip": "Form1.Designer.cs",
+              "ViewState": "AgIAAKIBAAAAAAAAAAAQwKkBAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T22:16:35.692Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Odevler\\vpa_odev_2\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Odevler\\vpa_odev_2\\Form1.cs [Tasar\u0131m]*",
+              "RelativeToolTip": "Form1.cs [Tasar\u0131m]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T21:23:11.408Z",
+              "EditorCaption": " [Tasar\u0131m]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Odevler\\vpa_odev_2\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Odevler\\vpa_odev_2\\Form1.cs*",
+              "RelativeToolTip": "Form1.cs*",
+              "ViewState": "AgIAAFgAAAAAAAAAAAAkwGwAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T21:39:38.41Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LogStack.cs",
+              "DocumentMoniker": "C:\\Odevler\\vpa_odev_2\\LogStack.cs",
+              "RelativeDocumentMoniker": "LogStack.cs",
+              "ToolTip": "C:\\Odevler\\vpa_odev_2\\LogStack.cs",
+              "RelativeToolTip": "LogStack.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAQwDYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T20:59:33.327Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "KutuphaneYonetim.cs",
+              "DocumentMoniker": "C:\\Odevler\\vpa_odev_2\\KutuphaneYonetim.cs",
+              "RelativeDocumentMoniker": "KutuphaneYonetim.cs",
+              "ToolTip": "C:\\Odevler\\vpa_odev_2\\KutuphaneYonetim.cs",
+              "RelativeToolTip": "KutuphaneYonetim.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAqwMkAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T20:41:55.786Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GirisForm.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Odevler\\vpa_odev_2\\GirisForm.cs",
+              "RelativeDocumentMoniker": "GirisForm.cs",
+              "ToolTip": "C:\\Odevler\\vpa_odev_2\\GirisForm.cs [Tasar\u0131m]",
+              "RelativeToolTip": "GirisForm.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T21:30:58.418Z",
+              "EditorCaption": " [Tasar\u0131m]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "VeriDeposu.cs",
+              "DocumentMoniker": "C:\\Odevler\\vpa_odev_2\\VeriDeposu.cs",
+              "RelativeDocumentMoniker": "VeriDeposu.cs",
+              "ToolTip": "C:\\Odevler\\vpa_odev_2\\VeriDeposu.cs",
+              "RelativeToolTip": "VeriDeposu.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T13:04:47.743Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "StackNode.cs",
+              "DocumentMoniker": "C:\\Odevler\\vpa_odev_2\\StackNode.cs",
+              "RelativeDocumentMoniker": "StackNode.cs",
+              "ToolTip": "C:\\Odevler\\vpa_odev_2\\StackNode.cs",
+              "RelativeToolTip": "StackNode.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T20:53:54.089Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RezervasyonQueue.cs",
+              "DocumentMoniker": "C:\\Odevler\\vpa_odev_2\\RezervasyonQueue.cs",
+              "RelativeDocumentMoniker": "RezervasyonQueue.cs",
+              "ToolTip": "C:\\Odevler\\vpa_odev_2\\RezervasyonQueue.cs",
+              "RelativeToolTip": "RezervasyonQueue.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T21:17:59.67Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "QueueNode.cs",
+              "DocumentMoniker": "C:\\Odevler\\vpa_odev_2\\QueueNode.cs",
+              "RelativeDocumentMoniker": "QueueNode.cs",
+              "ToolTip": "C:\\Odevler\\vpa_odev_2\\QueueNode.cs",
+              "RelativeToolTip": "QueueNode.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T13:01:54.388Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Odevler\\vpa_odev_2\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Odevler\\vpa_odev_2\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T21:22:19.501Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Ogrenci.cs",
+              "DocumentMoniker": "C:\\Odevler\\vpa_odev_2\\Ogrenci.cs",
+              "RelativeDocumentMoniker": "Ogrenci.cs",
+              "ToolTip": "C:\\Odevler\\vpa_odev_2\\Ogrenci.cs",
+              "RelativeToolTip": "Ogrenci.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T13:01:45.859Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Kitap.cs",
+              "DocumentMoniker": "C:\\Odevler\\vpa_odev_2\\Kitap.cs",
+              "RelativeDocumentMoniker": "Kitap.cs",
+              "ToolTip": "C:\\Odevler\\vpa_odev_2\\Kitap.cs",
+              "RelativeToolTip": "Kitap.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T13:21:03.29Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Islem.cs",
+              "DocumentMoniker": "C:\\Odevler\\vpa_odev_2\\Islem.cs",
+              "RelativeDocumentMoniker": "Islem.cs",
+              "ToolTip": "C:\\Odevler\\vpa_odev_2\\Islem.cs",
+              "RelativeToolTip": "Islem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T13:20:36.352Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -8,7 +8,8 @@
 
         public Ogrenci(string ad, string numara)
         {
-            Ad = ad; Numara = numara;
+            Ad = ad; 
+            Numara = numara;
         }
 
         public override string ToString()
