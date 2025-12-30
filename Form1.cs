@@ -15,15 +15,17 @@ namespace KutuphaneSistemi
         KutuphaneYonetim yonetim = VeriDeposu.Yonetim;
 
         Ogrenci girisYapanOgrenci;
-        public Form1()
+        private Form1()  //Alttaki formu kullanıyorum bunu değil, silemiyorum.
         {
-            InitializeComponent();
+            
         }
 
         public Form1(Ogrenci ogr)
         {
             InitializeComponent();
             girisYapanOgrenci = ogr;
+
+            this.Load += Form1_Load;
         }
 
         private void buttonKitapEkle_Click(object sender, EventArgs e)
@@ -35,7 +37,7 @@ namespace KutuphaneSistemi
             string isbn = textBox_isbn.Text;
             string tur = textBox_tur.Text;
 
-            //Boş mu diye kontrol et (Basit güvenlik)
+            //Boş mu diye kontrol et 
             if (string.IsNullOrEmpty(ad) || string.IsNullOrEmpty(isbn))
             {
                 MessageBox.Show("Lütfen en azından Kitap Adı ve ISBN giriniz!", "Eksik Bilgi", MessageBoxButtons.OK, MessageBoxIcon.Warning);
@@ -48,7 +50,6 @@ namespace KutuphaneSistemi
             }
 
             // Yeni bir kitap nesnesi oluştur
-            // (Burada Kitap sınıfının yapısına göre parantez içini dolduruyoruz)
             Kitap yeniKitap = new Kitap(ad, yazar, isbn, tur);
 
             // Yönetim sınıfındaki listeye ekle
@@ -69,7 +70,7 @@ namespace KutuphaneSistemi
         {
             //Verileri al
             string ad = textBoxAd.Text;
-            string no = textBoxNo.Text; // Sayı ise int.Parse(txtOgrenciNo.Text) yapabilirsin
+            string no = textBoxNo.Text; 
 
             //Kontrol et
             if (string.IsNullOrEmpty(ad) || string.IsNullOrEmpty(no))
@@ -84,12 +85,9 @@ namespace KutuphaneSistemi
             }
 
             //Öğrenciyi oluştur
-            // (Ogrenci sınıfının yapısına göre burayı düzenle. Ad ve No aldığını varsayıyorum)
 
-            Ogrenci yeniOgrenci = new Ogrenci(ad, no);
-
-            //Listeye ekle
-            yonetim.OgrenciEkle(yeniOgrenci);
+            Ogrenci ogr = new Ogrenci(ad, no);
+            yonetim.OgrenciEkle(ogr);
 
             //Log ekranına yaz
             listLoglar.Items.Add($"{DateTime.Now.ToShortTimeString()} - ÜYE: {ad} ({no}) sisteme kaydedildi.");
@@ -100,7 +98,8 @@ namespace KutuphaneSistemi
         }
         private void Form1_Load(object sender, EventArgs e)
         {
-            // Pencere başlığına öğrencinin adını yazalım
+            
+            //Hoşgeldin mesajı
             if (girisYapanOgrenci != null)
             {
                 this.Text = $"Kütüphane Sistemi - Hoşgeldin: {girisYapanOgrenci.Ad}";
@@ -112,6 +111,7 @@ namespace KutuphaneSistemi
             ListeleKitaplar();
             LoglariGuncelle();
             
+
         }
 
         // Kitapları ListBox'a dolduran metot
@@ -126,7 +126,7 @@ namespace KutuphaneSistemi
             {
                 string durum = k.Durum == KitapDurumu.Musait ? "MÜSAİT" : "DOLU";
 
-                // Bu formatı değiştirmeyelim, Ödünç Al butonu bu formata göre çalışıyor
+
                 string bilgi = $"{k.Ad} - {k.Yazar} ({durum})";
 
                 if (k.Durum == KitapDurumu.OduncAlindi)
@@ -134,7 +134,7 @@ namespace KutuphaneSistemi
                     bilgi += $" [Sıra: {k.RezervasyonSirasi.Count}]";
                 }
 
-                // ÖNEMLİ DÜZELTME: Veriyi listLoglar'a DEĞİL, listBoxKitaplar'a ekliyoruz.
+
                 listBoxKitaplar.Items.Add(bilgi);
             }
         }
@@ -142,9 +142,9 @@ namespace KutuphaneSistemi
         // Logları ListBox'a dolduran metot
         private void LoglariGuncelle()
         {
-            listLoglar.Items.Clear(); // Senin formundaki log listbox ismi
+            listLoglar.Items.Clear(); 
 
-            // LogStack sınıfında düzelttiğimiz dizi döndüren metodu kullanıyoruz
+  
             string[] logs = yonetim.LogKayitlari.GetAllLogs();
 
             foreach (var log in logs)
@@ -159,10 +159,10 @@ namespace KutuphaneSistemi
 
         private void buttonAra_Click(object sender, EventArgs e)
         {
-            string arananMetin = textBox1.Text.Trim(); // TextBox ismin txtArama olmalı
+            string arananMetin = textBox1.Text.Trim(); 
 
-            // Eğer kutu boşsa veya içindeki gri yazı duruyorsa listeyi sıfırla
-            if (string.IsNullOrEmpty(arananMetin) || arananMetin == "Kitap ara")
+            // Eğer kutu boşsa listeyi sıfırla
+            if (string.IsNullOrEmpty(arananMetin) )
             {
                 ListeleKitaplar();
                 return;
@@ -177,7 +177,7 @@ namespace KutuphaneSistemi
             if (bulunan != null)
             {
                 string durum = bulunan.Durum == KitapDurumu.Musait ? "MÜSAİT" : "DOLU";
-                // Bulunan kitabı SOLDAKİ listeye ekle
+                // Bulunan kitabı listeye ekle
                 listBoxKitaplar.Items.Add($"{bulunan.Ad} - {bulunan.Yazar} ({durum})");
             }
             else
@@ -196,13 +196,12 @@ namespace KutuphaneSistemi
             }
 
 
-            // Bu yüzden işlem yaparken seçili satırdaki Kitap Adı'ndan gerçek kitabı bulalım.
+            
             string seciliSatir = listBoxKitaplar.SelectedItem.ToString();
-            // Satır formatımız: "Kitap Adı - Yazar (Durum)" şeklindeydi.
-            // "-" işaretine kadar olan kısmı alırsak Kitap Adını buluruz.
+          
             string kitapAdi = seciliSatir.Split('-')[0].Trim();
 
-            // Kitabı isminden bul (Yönetim'deki KitapAra metodunu kullanıyoruz)
+            // Kitabı isminden bul 
             Kitap secilenKitap = yonetim.KitapAra(kitapAdi);
 
             if (secilenKitap == null)
@@ -226,12 +225,12 @@ namespace KutuphaneSistemi
                 return;
             }
 
-            // Yine aynı yöntemle seçilen kitabı buluyoruz
+            // Seçilen Kitap
             string seciliSatir = listBoxKitaplar.SelectedItem.ToString();
             string kitapAdi = seciliSatir.Split('-')[0].Trim();
             Kitap secilenKitap = yonetim.KitapAra(kitapAdi);
 
-            // İade Mantığı
+            // İade
             if (secilenKitap.Durum == KitapDurumu.Musait)
             {
                 MessageBox.Show("Bu kitap zaten kütüphanede, iade edilemez!");
@@ -261,7 +260,7 @@ namespace KutuphaneSistemi
 
             foreach (var k in populerler)
             {
-                // Boş (null) kayıtları atla
+                // null kayıtları atla
                 if (k != null)
                 {
                     listIstatistikler.Items.Add($"{k.OduncAlmaSayisi} KEZ - {k.Ad}");
@@ -271,37 +270,35 @@ namespace KutuphaneSistemi
 
         private void buttonCıkıs_Click(object sender, EventArgs e)
         {
-            this.Close();
+            this.Hide();
 
-            // Giriş formunu tekrar aç (Program kapanmaz, başa döner)
-            // Not: Application.Run(new GirisForm()) ile başlattığımız için
-            // GirisForm aslında arkada gizli duruyor olabilir veya yeniden oluşturabiliriz.
+            // Giriş formunu tekrar aç 
+           
 
-            // En temiz yöntem:
             GirisForm giris = new GirisForm();
             giris.Show();
         }
 
 
-        private void HesabimBilgileriniGuncelle()
+        private void HesabimBilgileriniGuncelle()  //Giriş yapan öğrencinin bilgileri yazdırılır
         {
             if (girisYapanOgrenci != null)
             {
                 lblOgrenciAd.Text = girisYapanOgrenci.Ad;
                 lblOgrenciNo.Text = girisYapanOgrenci.Numara;
-                lblKitapSayisi.Text = girisYapanOgrenci.AlinanKitapSayisi.ToString();
+                lblKitapSayisi.Text = girisYapanOgrenci.AlinanKitapSayisi.ToString();  
             }
             else
             {
                 
-                MessageBox.Show("HATA: Giriş yapan öğrenci verisi BOŞ (Null) geldi!");
+                MessageBox.Show("HATA: Giriş yapan öğrenci verisi BOŞ (Null) geldi!");  //kontrol
                 lblOgrenciAd.Text = "Veri Yok";
             }
         }
 
         private void tabHesap_Click(object sender, EventArgs e)
         {
-
+            HesabimBilgileriniGuncelle();
         }
     }
 }

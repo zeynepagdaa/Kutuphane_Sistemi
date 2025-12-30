@@ -79,7 +79,7 @@ namespace KutuphaneSistemi
 
         public Kitap KitapAra(string metin)
         {
-            // Eğer aranan metin boşsa, işlem yapma
+            // Eğer aranan metin boşsa işlem yapma
             if (string.IsNullOrEmpty(metin)) return null;
 
             KitapNode current = kitapHead;
@@ -102,7 +102,10 @@ namespace KutuphaneSistemi
             if (kitap.Durum == KitapDurumu.Musait)   // Kitap müsaitse ödünç verilir
             {
                 kitap.Durum = KitapDurumu.OduncAlindi;
-                kitap.OduncAlmaSayisi++;
+                kitap.OduncAlmaSayisi++;   //istatistik için
+                ogrenci.AlinanKitapSayisi++;    //hesap bilgilerinde görünür
+                kitap.OduncAlanOgrenci = ogrenci;
+
                 LogKayitlari.Push($"{DateTime.Now}: {kitap.Ad} ödünç alındı ({ogrenci.Ad})."); //Rezervasyon işlemi başarılı
                 return "İşlem Başarılı: Kitap ödünç verildi.";
             }
@@ -121,23 +124,36 @@ namespace KutuphaneSistemi
             if (!kitap.RezervasyonSirasi.IsEmpty()) //Rezervasyon sırası doluysa:
             {
                 Ogrenci siradaki = kitap.RezervasyonSirasi.Dequeue();
+                kitap.OduncAlmaSayisi++;  //Otomatik olarak sıradaki kişiye geçer
+                kitap.Durum = KitapDurumu.OduncAlindi;
+                kitap.OduncAlanOgrenci = siradaki;
                 kitap.OduncAlmaSayisi++;
-                LogKayitlari.Push($"{DateTime.Now}: {kitap.Ad} otomatik olarak {siradaki.Ad} kişisine atandı."); //İade edilen kitabı almak için bekleyen varsa kitap otomatik olarak ona geçer.
+                siradaki.AlinanKitapSayisi++;
+
+                LogKayitlari.Push($"{DateTime.Now}: {kitap.Ad} iade edildi."); //İade başarılı LogKayitlari'na yazılır.
+                LogKayitlari.Push($"{DateTime.Now}: {kitap.Ad} otomatik olarak {siradaki.Ad} kişisine atandı.");
+                //İade edilen kitabı almak için bekleyen varsa kitap otomatik olarak ona geçer.
+
                 return $"Kitap İade Edildi ve Sıradaki Öğrenciye ({siradaki.Ad}) Atandı.";
             }
+            if (kitap.OduncAlanOgrenci == null)
+                return "Hata: Kitap zaten kütüphanede.";  //Alınmamış kitap iade edilemez.
 
+            
+            kitap.OduncAlanOgrenci.AlinanKitapSayisi--;  //Öğrencinin sahip olduğu kitap sayısı -1
+            kitap.OduncAlanOgrenci = null;
             kitap.Durum = KitapDurumu.Musait;  //Rezervasyon sırasında bekleyen yoksa kitap müsait
             return "Kitap İade Edildi.";
         }
-        // KutuphaneYonetim.cs içine eklenecek yardımcı metot
+        
         public Kitap[] GetTumKitaplar()
         {
-            // 1. Adım: Kaç kitap var sayalım
+            // Kaç kitap var 
             int count = 0;
             KitapNode temp = kitapHead;
             while (temp != null) { count++; temp = temp.Next; }
 
-            // 2. Adım: Sayı kadar dizi oluşturup dolduralım
+            //Kitap dizsi 
             Kitap[] kitaplar = new Kitap[count];
             temp = kitapHead;
             int i = 0;
@@ -155,7 +171,7 @@ namespace KutuphaneSistemi
         {
             Kitap[] kitaplar = GetTumKitaplar(); // Yukarıdaki metodu kullanır
 
-            // Bubble Sort Algoritması (Ödünç sayısına göre)
+            // Bubble Sort Algoritması 
             for (int i = 0; i < kitaplar.Length - 1; i++)
             {
                 for (int j = 0; j < kitaplar.Length - i - 1; j++)
@@ -170,7 +186,7 @@ namespace KutuphaneSistemi
                 }
             }
 
-            // İlk 5 tanesini (veya daha az varsa hepsini) döndür
+            // İlk 5 tanesini döndür
             int topCount = Math.Min(5, kitaplar.Length);
             Kitap[] top5 = new Kitap[topCount];
             for (int k = 0; k < topCount; k++) top5[k] = kitaplar[k];
@@ -198,7 +214,7 @@ namespace KutuphaneSistemi
             OgrenciNode current = ogrenciHead;
             while (current != null)
             {
-                // ISBN eşleşiyor mu kontrol et
+                // Numara eşleşiyor mu kontrol et
                 if (current.Data.Numara == numara)
                 {
                     return true; // Evet, bu öğrenci zaten var
@@ -214,14 +230,14 @@ namespace KutuphaneSistemi
             OgrenciNode current = ogrenciHead; // Listemizin başı
             while (current != null)
             {
-                // Öğrenci numarası eşleşiyor mu? (Ogrenci sınıfında numara özelliğinin adı 'No' veya 'OkulNo' varsayılmıştır)
+                // Öğrenci numarası eşleşiyor mu? 
                 if (current.Data.Numara == ogrenciNo)
                 {
-                    return current.Data; // Öğrenciyi bulduk, geri döndür
+                    return current.Data; // Öğrenciyi bulduk, döndür
                 }
                 current = current.Next; // Bir sonraki düğüme geç
             }
-            return null; // Liste bitti, öğrenci bulunamadı
+            return null; //öğrenci bulunamadı
         }
 
         private void OrnekVeriYukle()

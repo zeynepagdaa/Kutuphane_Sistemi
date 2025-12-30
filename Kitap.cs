@@ -12,6 +12,9 @@
 
         public KitapDurumu Durum { get; set; } = KitapDurumu.Musait;
 
+        public Ogrenci OduncAlanOgrenci;
+
+
         public int OduncAlmaSayisi { get; set; } = 0; // İstatistik için
 
         public RezervasyonQueue RezervasyonSirasi { get; private set; } // Her kitap için kuyruk 

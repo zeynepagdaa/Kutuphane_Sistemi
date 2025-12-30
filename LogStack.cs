@@ -11,7 +11,7 @@ namespace KutuphaneSistemi
         private StackNode top = null!;
         public int Count { get; private set; } = 0;
 
-        public void Push(string LogMessage)
+        public void Push(string LogMessage)  //Yığına ekleme
         {
             StackNode newNode = new StackNode(LogMessage);
             newNode.Next = top;
